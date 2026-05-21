@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Theme: Dark (default) ─────────────────────────────────────────── */
+:root, [data-theme="dark"] {
+  --bg-primary:    #1a1a1a;
+  --bg-secondary:  #242424;
+  --bg-tertiary:   #2e2e2e;
+  --bg-hover:      #333333;
+  --bg-active:     #3a3a3a;
+
+  --border-default: #383838;
+  --border-subtle:  #2d2d2d;
+
+  --text-primary:   #e8e8e8;
+  --text-secondary: #a0a0a0;
+  --text-muted:     #686868;
+  --text-accent:    #7aa2f7;
+
+  --accent-blue:   122 162 247;
+  --accent-green:  158 206 106;
+  --accent-orange: 255 158 100;
+  --accent-red:    247 118 142;
+  --accent-purple: 187 154 247;
+
+  --scrollbar-thumb: #383838;
+  --scrollbar-hover: #4a4a4a;
+}
+
+/* ── Theme: Light ──────────────────────────────────────────────────── */
+[data-theme="light"] {
+  --bg-primary:    #f0f0f0;
+  --bg-secondary:  #ffffff;
+  --bg-tertiary:   #e8e8e8;
+  --bg-hover:      #dcdcdc;
+  --bg-active:     #d0d0d0;
+
+  --border-default: #d0d0d0;
+  --border-subtle:  #e0e0e0;
+
+  --text-primary:   #1a1a1a;
+  --text-secondary: #555555;
+  --text-muted:     #999999;
+  --text-accent:    #3b82f6;
+
+  --accent-blue:   59 130 246;
+  --accent-green:  34 197 94;
+  --accent-orange: 249 115 22;
+  --accent-red:    239 68 68;
+  --accent-purple: 168 85 247;
+
+  --scrollbar-thumb: #c0c0c0;
+  --scrollbar-hover: #a0a0a0;
+}
+
+/* ── Theme: Midnight ───────────────────────────────────────────────── */
+[data-theme="midnight"] {
+  --bg-primary:    #0d1117;
+  --bg-secondary:  #161b22;
+  --bg-tertiary:   #21262d;
+  --bg-hover:      #30363d;
+  --bg-active:     #3c444d;
+
+  --border-default: #30363d;
+  --border-subtle:  #21262d;
+
+  --text-primary:   #e6edf3;
+  --text-secondary: #8b949e;
+  --text-muted:     #6e7681;
+  --text-accent:    #58a6ff;
+
+  --accent-blue:   88 166 255;
+  --accent-green:  63 185 80;
+  --accent-orange: 210 153 34;
+  --accent-red:    248 81 73;
+  --accent-purple: 188 140 255;
+
+  --scrollbar-thumb: #30363d;
+  --scrollbar-hover: #484f58;
+}
+
+/* ── Base styles ───────────────────────────────────────────────────── */
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body, #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar-hover);
+  }
+}
